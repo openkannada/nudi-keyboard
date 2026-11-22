@@ -11,7 +11,7 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parent.parent / "kannada_kgp" / "source"
 
 INTRO = [
-    "Kannada KGP (Nudi) types Kannada on the Kannada Ganaka Parishat (KGP) phonetic layout, the "
+    "Kannada KGP types Kannada on the Kannada Ganaka Parishat (KGP) phonetic layout, the "
     "standard layout of the Government of Karnataka and of the Nudi software. If you learned to type "
     "Kannada on Nudi, your fingers already know this keyboard.",
     "Type a consonant, then a vowel key for its vowel sign: <kbd>k</kbd> <kbd>A</kbd> types ಕಾ. "
@@ -88,7 +88,7 @@ kbd { color: black; font: 0.9em sans-serif; border: solid 1px grey; background: 
 
 def main():
     help_php = f"""<?php
-  $pagename = 'Kannada KGP (Nudi) keyboard help';
+  $pagename = 'Kannada KGP keyboard help';
   $pagetitle = $pagename;
   $pagestyle = <<<END
 {STYLE}
@@ -111,7 +111,7 @@ END;
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Kannada KGP (Nudi)</title>
+<title>Kannada KGP</title>
 <style>
 body {{ font: 11pt sans-serif; }}
 h1, h2 {{ color: #2a4a7a; }}
@@ -119,7 +119,7 @@ h1, h2 {{ color: #2a4a7a; }}
 </style>
 </head>
 <body>
-<h1>Kannada KGP (Nudi)</h1>
+<h1>Kannada KGP</h1>
 {body()}
 <h2>Phones and tablets</h2>
 <p>{TOUCH}</p>

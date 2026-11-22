@@ -54,7 +54,7 @@ await page.goto('http://kgp.test/');
 await page.evaluate(async () => {
   await keyman.init({ attachType: 'auto' });
   await keyman.addKeyboards({
-    id: 'kannada_kgp', name: 'Kannada KGP (Nudi)', filename: 'http://kgp.test/kannada_kgp.js',
+    id: 'kannada_kgp', name: 'Kannada KGP', filename: 'http://kgp.test/kannada_kgp.js',
     languages: { id: 'kn', name: 'Kannada' },
   });
   await keyman.setActiveKeyboard('kannada_kgp', 'kn');
