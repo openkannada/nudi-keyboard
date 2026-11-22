@@ -1,0 +1,4 @@
+build/
+*.kpj.user
+node_modules
+__pycache__/

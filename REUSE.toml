@@ -1,0 +1,15 @@
+version = 1
+SPDX-PackageName = "nudi-keyboard"
+SPDX-PackageDownloadLocation = "https://github.com/openkannada/nudi-keyboard"
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 The Open Kannada Authors"
+SPDX-License-Identifier = "MIT"
+
+# jquery.ime's KGP rules, kept as the reference for the parity test. The file offers GPLv3 or MIT; MIT is used here.
+[[annotations]]
+path = "tests/jquery-ime/rules/**"
+precedence = "override"
+SPDX-FileCopyrightText = ["2012 Aravinda VK", "The jquery.ime contributors"]
+SPDX-License-Identifier = "MIT"
