@@ -136,7 +136,7 @@ def main():
         "displayUnderlying": True,
         "layer": [letter_layer("default", False), letter_layer("shift", True), numeric_layer()],
     }
-    OUT.write_text(json.dumps({"phone": phone, "tablet": phone}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps({"phone": phone}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
