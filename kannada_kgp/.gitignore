@@ -2,3 +2,6 @@
 build/
 *.kpj.user
 node_modules/
+source/*.kmx
+source/*.kvk
+source/*.js
