@@ -1,0 +1,42 @@
+# taps	expected	what it checks
+default-K_K default-K_N default-K_F default-K_N default-K_W	ಕನ್ನಡ	taps type through the rules
+default-K_K default-K_A>K_A	ಕಾ	long press on ಅ gives the ಆ key, a sign after a consonant
+default-K_N default-K_F default-K_F default-K_N	ನ್‌ನ	double ್ keeps the virama visible
+default-K_K>T_QA	ಕ಼	long press on ಕ gives ಕ಼
+default-K_J>T_ZA default-K_I	ಜ಼ಿ	sign after a touch nukta letter
+default-K_R>T_RRA default-K_A>K_A	ಱಾ	ಱ from the long press takes a sign
+default-K_L>T_LLLA	ೞ	ೞ
+default-K_N>T_NNA_POLLU	ೝ	ೝ
+default-K_K default-K_M>K_M	ಕಂ	long press on ಮ gives the anusvara
+default-K_K default-K_U>T_RRI	ಕೄ	ೠ key types ೄ after a consonant
+default-K_U>T_LI	ಌ	vocalic L letter
+default-K_K default-K_U>T_LII	ಕೣ	vocalic LL sign
+default-K_S>T_AVAGRAHA	ಽ	avagraha
+default-K_M>T_CANDRABINDU	ಁ	candrabindu
+default-K_M>T_ANUSVARA_ABOVE	ೳ	anusvara above right
+default-K_H>T_JIHVAMULIYA	ೱ	jihvamuliya
+default-K_R default-K_F>K_F default-K_Y	ರ‍್ಯ	long press on ್ gives F, the non-reph ra
+shift-K_K	ಖ	shift layer
+shift-K_X	X	X with nothing before it stays Latin
+default-K_W shift-K_X	ಡ಼	X key adds the nukta
+numeric-K_1 numeric-K_0	೧೦	Kannada digits
+numeric-K_1>T_ASCII_1	1	long press gives the ASCII digit
+default-K_PERIOD>U_0964	।	danda
+numeric-K_0>T_ASCII_0 numeric-K_9>T_ASCII_9	09	ASCII 0 and 9
+default-K_N default-K_F default-K_F default-K_J>T_ZA	ನ್\u200cಜ಼	ZWNJ before a touch nukta letter
+default-K_R default-K_F default-K_F>K_F default-K_J>T_ZA	ರ\u200d್ಜ಼	non-reph ra before a touch nukta letter
+default-K_K>T_KHHA	ಖ಼	KHHA
+default-K_G>T_GHHA	ಗ಼	GHHA
+default-K_P>T_FA	ಫ಼	FA
+default-K_U>T_RRI	ೠ	vocalic RR letter
+default-K_K default-K_U>T_LI	ಕೢ	vocalic L sign
+default-K_U>T_LII	ೡ	vocalic LL letter
+default-K_J>T_ZA default-K_U>T_RRI	ಜ಼ೄ	vocalic RR sign after a nukta letter
+default-K_J>T_ZA default-K_U>T_LI	ಜ಼ೢ	vocalic L sign after a nukta letter
+default-K_J>T_ZA default-K_U>T_LII	ಜ಼ೣ	vocalic LL sign after a nukta letter
+default-K_M>T_SPACING_CANDRABINDU	ಀ	spacing candrabindu
+default-K_H>T_UPADHMANIYA	ೲ	upadhmaniya
+default-K_PERIOD>T_SIDDHAM	಄	siddham
+default-K_D shift-K_X>T_NUKTA	ದ಼	the nukta key after a consonant
+default-K_K shift-K_M>T_ANUSVARA_ABOVE	ಕೳ	long press on the Shift layer
+shift-K_L>T_LLLA default-K_I	ೞಿ	ೞ from the Shift layer takes a sign
