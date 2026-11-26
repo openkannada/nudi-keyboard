@@ -80,8 +80,8 @@ python3 tests/run_tests.py --fuzz 50000 --keymanweb 3000 --touch --words words.t
 | Test | Result |
 |---|---|
 | Cases, Keyman Core | 116/116 |
-| Parity with jquery.ime #876 | 57,458 sequences: 51,573 identical, 5,558 where jquery.ime types a Latin X, 327 where it types a Latin f, 0 other differences |
-| Parity with jquery.ime master | the same, plus 645 differences, all in sequences with `F`, `ff` or `KX`, the keys #876 changes |
+| Parity with jquery.ime #876 | 57,458 sequences: 51,573 identical, 5,558 where jquery.ime types a Latin X, 327 where it types a Latin f, 0 other differences, also in the keys typed before each X or f |
+| Parity with jquery.ime master | the same, plus 645 differences, and 26 in the keys before an X or f, all in sequences with `F`, `ff` or `KX`, the keys #876 changes |
 | Normalization | 57,574/57,574 outputs unchanged |
 | Round trip, 200,000 most frequent Kannada Wikipedia words | 199,966 typable, all typed back exactly; the other 34 are misspellings or not canonical |
 | KeymanWeb 18.0.255 against Keyman Core | 3,116/3,116 identical |

@@ -60,6 +60,12 @@ def sequences(fuzz, seed=20261122):
     return list(dict.fromkeys(s for s in seqs if not s.endswith("\\")))
 
 
+def before_unhandled(seq):
+    """The keys typed before the key that an X or f modifies, the part jquery.ime handles too."""
+    i = min((seq.index(c) for c in "Xf" if c in seq), default=len(seq))
+    return seq[: max(i - 1, 0)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--words")
@@ -96,12 +102,21 @@ def main():
                 kind = "differs"
             kinds[kind] += 1
             examples.setdefault(kind, []).append((s, o, t))
+        # Where jquery.ime leaves a Latin X or f, the keys typed before the key ahead of it must still agree.
+        exempt = [s for k, ex in examples.items() if k != "differs" for s, _, _ in ex]
+        prefixes = sorted({p for p in (before_unhandled(s) for s in exempt) if p})
+        if prefixes:
+            ours_p = kgp.keyman_core(prefixes)
+            theirs_p = kgp.normalize(kgp.jquery_ime(prefixes, rules))
+            early = [(s, o, t) for s, o, t in zip(prefixes, ours_p, theirs_p) if o != t]
+            kinds["differs before an X or f"] += len(early)
+            examples["differs before an X or f"] = early
         print(f"parity with {name}: {len(seqs)} sequences, " + ", ".join(f"{v} {k}" for k, v in kinds.most_common()))
         for kind, ex in examples.items():
             for s, o, t in ex[: (3 if args.quiet else 12)]:
                 print(f"  {kind}: {s!r}: keyman {show(o)}, jquery.ime {show(t)}")
         if "#876" in name:
-            failures += kinds["differs"]
+            failures += kinds["differs"] + kinds["differs before an X or f"]
 
     outputs = got + ours
     normalized = kgp.normalize(outputs)
