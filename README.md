@@ -31,10 +31,17 @@ Install the Keyman compiler (no admin rights needed):
 
 ```bash
 npm install @keymanapp/kmc@18.0.255
-npx kmc build -W --for-publishing kannada_kgp/kannada_kgp.kpj
+npx kmc build kannada_kgp/source/kannada_kgp.kmn
 ```
 
-Inside a `keymanapp/keyboards` checkout the package finds the shared Noto Sans Kannada font. Standalone, `npx kmc build kannada_kgp/source/kannada_kgp.kmn` builds the keyboard without the package.
+This builds the keyboard without its package. The files are written to `kannada_kgp/source/`.
+
+The package (`.kmp`) also carries Noto Sans Kannada, which it takes from a [keymanapp/keyboards](https://github.com/keymanapp/keyboards) checkout. Copy `kannada_kgp/` to `release/k/` in that checkout and run both commands in its top folder. `npm install` gets the compiler version that repository uses:
+
+```bash
+npm install
+npx kmc build -W --for-publishing release/k/kannada_kgp/kannada_kgp.kpj
+```
 
 The touch layout, the desktop on-screen keyboard and the help pages are generated; edit the scripts, not the output:
 
