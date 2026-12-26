@@ -34,9 +34,12 @@ npm install @keymanapp/kmc@18.0.255
 npx kmc build kannada_kgp/source/kannada_kgp.kmn
 ```
 
-This builds the keyboard without its package. The package (`.kmp`) also carries Noto Sans Kannada, which it takes from a [keymanapp/keyboards](https://github.com/keymanapp/keyboards) checkout, so build it there, with `kannada_kgp/` in `release/k/`:
+This builds the keyboard without its package. The files are written to `kannada_kgp/source/`.
+
+The package (`.kmp`) also carries Noto Sans Kannada, which it takes from a [keymanapp/keyboards](https://github.com/keymanapp/keyboards) checkout. Copy `kannada_kgp/` to `release/k/` in that checkout and run both commands in its top folder. `npm install` gets the compiler version that repository uses:
 
 ```bash
+npm install
 npx kmc build -W --for-publishing release/k/kannada_kgp/kannada_kgp.kpj
 ```
 
